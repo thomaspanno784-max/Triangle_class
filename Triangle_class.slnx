@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Triangle_class/Triangle_class.vcxproj" Id="f3a43140-fe30-4029-8807-f4d218de4d4a" />
+</Solution>
